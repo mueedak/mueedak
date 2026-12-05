@@ -1,5 +1,5 @@
 <!-- Animated header wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Mueed&fontSize=60&fontAlignY=35&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Mueed Ahmed Khan&fontSize=60&fontAlignY=35&animation=fadeIn" width="100%" />
 
 <!-- Typing animation -->
 <h2 align="center">
