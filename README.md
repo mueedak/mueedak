@@ -1,45 +1,90 @@
-<!-- Animated header wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Mueed Ahmed Khan&fontSize=60&fontAlignY=35&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=250&section=header&text=Mueed%20Ahmed%20Khan&fontSize=45&fontColor=F2F2ED&fontAlignY=40&animation=fadeIn" width="100%" />
 
-<!-- Typing animation -->
+
+
 <h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi,+I'm+Mueed+👋;BSCS+Student+%7C+Semester+3;C%2B%2B+•+Java+•+Assembly;Building+things+that+actually+run+🚀" alt="Typing SVG" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1200&color=A2DBFA&center=true&vCenter=true&width=800&height=50&lines=%3C%2F%3E+Computer+Science+Student;%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB+Software+Developer;%F0%9F%92%A1+Prompt+Engineer;%F0%9F%8C%8D+Turning+Code+into+Real+World+Systems" alt="Typing SVG" />
+
 </h2>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mueedak&label=Profile+Views&color=0e75b6&style=flat" />
+  
+  <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-1f6feb?style=flat&labelColor=0d1117" />
+  
 </p>
+
+<p align="center">
+
+  <a href="https://www.linkedin.com/in/mueed-ahmed-khan/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Mueed%20Ahmed%20Khan-0A66C2?style=flat&labelColor=0d1117&logo=linkedin&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Email-mueedkhan135%40gmail.com-1f6feb?style=flat&labelColor=0d1117&logo=gmail&logoColor=white" />
+  
+</p>
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=mueedak&label=Profile+Views&color=1f6feb&labelColor=0d1117&style=flat" />
+
+</p>
+
+
 
 ---
 
-## 👨‍💻 About Me
-- 🎓 BSCS student, currently in semester 3
-- 🔭 Working on: **Airline Management System** (C++ / Java Swing) and **Dots & Boxes** game in C++
-- 🌱 Learning: Data Structures & Algorithms, COAL (x86 Assembly)
-- 💡 Goal: coursework ko real, working systems me convert karna
 
-## 🛠 Tech Stack
+
+## 👨‍💻 About Me
+
+🎓 **Education:** BS CS Student (3rd Semester)
+🔭 **Current Projects:**
+**Dots & Boxes Game** (C++ · HTML · CSS · JS )
+**Airline Management System** (C++ / Java)
+**Bakery Management System** (C++)
+🌱 **Core Focus:** Data Structures & Algorithms, Computer Organization & Assembly Language (x86), Object Oriented Programming
+🚀 **Skills & Interests:** High-Performance C++ Development, Systems Programming, Algorithm Optimization & AI Prompting
+💡 **Goal:** Translating core coursework into real-world, functional software systems.
+## 🛠 Languages & Tools
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,git,github,vscode,linux&theme=dark" />
+
+<img src="https://skillicons.dev/icons?i=cpp,java,html,css,js,py,vscode,visualstudio,git,github&theme=dark" />
+
 </p>
+
+
 
 ## 📊 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mueedak&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mueedak&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" />
+
 </p>
 
-## 📈 Contribution Graph
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="100%" />
+
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=mueedak&theme=dark&background=0d1117&border=30363d&ring=58a6ff&fire=ff7b72&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
+
+</p>
+
+
 
 ## 📫 Connect with me
+
 <p align="center">
-  <a href="https://linkedin.com/in/your-name"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<a href="https://linkedin.com/in/your-name"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+<a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%" />
