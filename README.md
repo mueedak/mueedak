@@ -9,26 +9,17 @@
 </h2>
 
 <p align="center">
-  
-  <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-1f6feb?style=flat&labelColor=0d1117" />
-  
+  <img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-1f6feb?style=flat&labelColor=000000" />
 </p>
-
 <p align="center">
-
   <a href="https://www.linkedin.com/in/mueed-ahmed-khan/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Mueed%20Ahmed%20Khan-0A66C2?style=flat&labelColor=0d1117&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Mueed%20Ahmed%20Khan-1f6feb?style=flat&labelColor=000000&logo=linkedin&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Email-mueedkhan135%40gmail.com-1f6feb?style=flat&labelColor=0d1117&logo=gmail&logoColor=white" />
-  
+  <img src="https://img.shields.io/badge/Email-mueedkhan135%40gmail.com-1f6feb?style=flat&labelColor=000000&logo=gmail&logoColor=white" />
+  </p>
+  <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mueedak&label=Profile+Views&color=1f6feb&labelColor=000000&style=flat" />
 </p>
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=mueedak&label=Profile+Views&color=1f6feb&labelColor=0d1117&style=flat" />
-
-</p>
-
 
 
 ---
@@ -37,23 +28,30 @@
 
 ## 👨‍💻 About Me
 
-🎓 **Education:** BS CS Student (3rd Semester)
-🔭 **Current Projects:**
-**Dots & Boxes Game** (C++ · HTML · CSS · JS )
-**Airline Management System** (C++ / Java)
-**Bakery Management System** (C++)
-🌱 **Core Focus:** Data Structures & Algorithms, Computer Organization & Assembly Language (x86), Object Oriented Programming
-🚀 **Skills & Interests:** High-Performance C++ Development, Systems Programming, Algorithm Optimization & AI Prompting
-💡 **Goal:** Translating core coursework into real-world, functional software systems.
+- 🎓 **Education:** BS CS Student @ Air University
+- 🔭 **Current Projects:**
+  - **Dots & Boxes Game** (C++ · HTML · CSS · JS)
+  - **Airline Management System** (C++ · Java)
+  - **Bakery Management System** (C++)
+- 🌱 **Core Focus:** Data Structures & Algorithms, Computer Organization & Assembly Language (x86), Object Oriented Programming
+- 🚀 **Skills & Interests:** High-Performance C++ Development, Systems Programming, Algorithm Optimization & AI Prompting
+- 💡 **Goal:** Translating core coursework into real-world, functional software systems.
+
+---
+
 ## 🛠 Languages & Tools
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,java,html,css,js,py,vscode,visualstudio,git,github&theme=dark" />
-
+  <strong>Languages</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=cpp,java,py,html,css,js&theme=dark" />
 </p>
 
+<p align="center">
+  <strong>Tools & IDEs</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,androidstudio,github&theme=dark" />
+</p>
 
+---
 
 ## 📊 GitHub Stats
 
@@ -73,18 +71,23 @@
 
 </p>
 
-
+---
 
 ## 📫 Connect with me
 
 <p align="center">
 
-<a href="https://linkedin.com/in/your-name"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://linkedin.com/in/mueed-ahmed-khan">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:your@email.com">
+<img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<a href="https://your-portfolio-link.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-8A5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
 
 </p>
-
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%" />
